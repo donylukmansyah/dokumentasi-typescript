@@ -1,0 +1,16 @@
+// import './tipe-data.js';
+// import './type-aliases.js';
+// import './optional-properties.js';
+// import './enum.js';
+// import './unknow.js';
+// import './type-assertion.js';
+// import './struktur-control.js';
+// import './function.js';
+// import './void-never.js';
+// import './arrow-function.js';
+// import './overloading-fungsi.js';
+// import './callback-type-safety.js';
+// import './OOP.js';
+// import './interface.js';
+// import './generics.js';
+import './utility-type.js';
